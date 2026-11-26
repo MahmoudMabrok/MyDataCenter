@@ -3,8 +3,8 @@
   "store": {
     "name": "البحيري للألبان",
     "description": "منتجات ألبان طبيعية من المزرعة إلى بيتك",
-    "logoUrl": "https://raw.githubusercontent.com/MahmoudMabrok/MyDataCenter/main/albuhairy/images/logo.svg",
-    "bannerUrl": "https://raw.githubusercontent.com/MahmoudMabrok/MyDataCenter/main/albuhairy/images/banner.svg",
+    "logoUrl": "https://raw.githubusercontent.com/MahmoudMabrok/MyDataCenter/main/albuhairy/images/reference/logo.png",
+    "bannerUrl": "https://raw.githubusercontent.com/MahmoudMabrok/MyDataCenter/main/albuhairy/images/reference/banner.png",
     "phone": "+201016567411",
     "whatsapp": "+201016567411",
     "currency": "جنيه",
@@ -18,7 +18,7 @@
       "name": "لبن بقري",
       "price": 25,
       "unit": "لتر",
-      "imageUrl": "https://raw.githubusercontent.com/MahmoudMabrok/MyDataCenter/main/albuhairy/images/milk.svg",
+      "imageUrl": "https://raw.githubusercontent.com/MahmoudMabrok/MyDataCenter/main/albuhairy/images/reference/cow-milk.png",
       "available": true,
       "visible": true,
       "sortOrder": 1
@@ -28,7 +28,7 @@
       "name": "لبن جاموسي",
       "price": 30,
       "unit": "لتر",
-      "imageUrl": "https://raw.githubusercontent.com/MahmoudMabrok/MyDataCenter/main/albuhairy/images/milk.svg",
+      "imageUrl": "https://raw.githubusercontent.com/MahmoudMabrok/MyDataCenter/main/albuhairy/images/reference/buffalo-milk.png",
       "available": true,
       "visible": true,
       "sortOrder": 2
@@ -38,7 +38,7 @@
       "name": "زبدة بقري",
       "price": 250,
       "unit": "كيلو",
-      "imageUrl": "https://raw.githubusercontent.com/MahmoudMabrok/MyDataCenter/main/albuhairy/images/butter.svg",
+      "imageUrl": "https://raw.githubusercontent.com/MahmoudMabrok/MyDataCenter/main/albuhairy/images/reference/cow-butter.png",
       "available": true,
       "visible": true,
       "sortOrder": 3
@@ -48,7 +48,7 @@
       "name": "زبدة جاموسي",
       "price": 320,
       "unit": "كيلو",
-      "imageUrl": "https://raw.githubusercontent.com/MahmoudMabrok/MyDataCenter/main/albuhairy/images/butter.svg",
+      "imageUrl": "https://raw.githubusercontent.com/MahmoudMabrok/MyDataCenter/main/albuhairy/images/reference/buffalo-butter.png",
       "available": true,
       "visible": true,
       "sortOrder": 4
@@ -58,7 +58,7 @@
       "name": "جبنة قريش طازجة",
       "price": 85,
       "unit": "كيلو",
-      "imageUrl": "https://raw.githubusercontent.com/MahmoudMabrok/MyDataCenter/main/albuhairy/images/cheese.svg",
+      "imageUrl": "https://raw.githubusercontent.com/MahmoudMabrok/MyDataCenter/main/albuhairy/images/reference/cottage-cheese.png",
       "available": false,
       "visible": true,
       "sortOrder": 5
@@ -68,7 +68,7 @@
       "name": "قشطة بلدي",
       "price": 130,
       "unit": "كيلو",
-      "imageUrl": "https://raw.githubusercontent.com/MahmoudMabrok/MyDataCenter/main/albuhairy/images/cream.svg",
+      "imageUrl": "https://raw.githubusercontent.com/MahmoudMabrok/MyDataCenter/main/albuhairy/images/reference/cream.png",
       "available": true,
       "visible": true,
       "sortOrder": 6
@@ -78,7 +78,7 @@
       "name": "بيض بلدي طازج",
       "price": 6,
       "unit": "بيضة",
-      "imageUrl": "https://raw.githubusercontent.com/MahmoudMabrok/MyDataCenter/main/albuhairy/images/eggs.svg",
+      "imageUrl": "https://raw.githubusercontent.com/MahmoudMabrok/MyDataCenter/main/albuhairy/images/reference/eggs.png",
       "available": true,
       "visible": true,
       "sortOrder": 7
@@ -91,7 +91,7 @@
       "title": "زبدة جاموسي بسعر خاص اليوم",
       "originalPrice": 350,
       "offerPrice": 320,
-      "imageUrl": "https://raw.githubusercontent.com/MahmoudMabrok/MyDataCenter/main/albuhairy/images/butter-offer.svg",
+      "imageUrl": "https://raw.githubusercontent.com/MahmoudMabrok/MyDataCenter/main/albuhairy/images/reference/butter-offer.png",
       "active": true,
       "expiresAt": null,
       "sortOrder": 1
