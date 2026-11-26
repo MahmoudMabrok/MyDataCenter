@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "store": {
+    "name": "البحيري للألبان",
+    "description": "منتجات ألبان طبيعية من المزرعة إلى بيتك",
+    "logoUrl": "",
+    "bannerUrl": "",
+    "phone": "+201016567411",
+    "whatsapp": "+201016567411",
+    "currency": "جنيه",
+    "whatsappEnabled": true,
+    "phoneEnabled": true,
+    "deliveryAvailable": true
+  },
+  "products": [
+    { "id": "cow_milk", "name": "لبن بقري", "price": 25, "unit": "لتر", "imageUrl": "", "available": true, "visible": true, "sortOrder": 1 },
+    { "id": "buffalo_milk", "name": "لبن جاموسي", "price": 30, "unit": "لتر", "imageUrl": "", "available": true, "visible": true, "sortOrder": 2 },
+    { "id": "cow_butter", "name": "زبدة بقري", "price": 250, "unit": "كيلو", "imageUrl": "", "available": true, "visible": true, "sortOrder": 3 },
+    { "id": "buffalo_butter", "name": "زبدة جاموسي", "price": 320, "unit": "كيلو", "imageUrl": "", "available": true, "visible": true, "sortOrder": 4 },
+    { "id": "cottage_cheese", "name": "جبنة قريش طازجة", "price": 85, "unit": "كيلو", "imageUrl": "", "available": false, "visible": true, "sortOrder": 5 },
+    { "id": "cream", "name": "قشطة بلدي", "price": 130, "unit": "كيلو", "imageUrl": "", "available": true, "visible": true, "sortOrder": 6 },
+    { "id": "eggs", "name": "بيض بلدي طازج", "price": 6, "unit": "بيضة", "imageUrl": "", "available": true, "visible": true, "sortOrder": 7 }
+  ],
+  "offers": [
+    { "id": "butter_offer", "productId": "buffalo_butter", "title": "زبدة جاموسي بسعر خاص اليوم", "originalPrice": 350, "offerPrice": 320, "imageUrl": "", "active": true, "expiresAt": null, "sortOrder": 1 }
+  ]
+}
